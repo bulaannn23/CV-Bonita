@@ -1,0 +1,177 @@
+/* ============================================= */
+/* EXTERNAL CSS - styles.css                     */
+/* ============================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+}
+
+/* Foto Profil */
+.foto-profil {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: block;
+  object-fit: cover;
+}
+
+/* ========== EXTERNAL CSS: <h3> ========== */
+/* margin-top dan padding-left <h3> diterapkan via External CSS */
+h3 {
+  text-align: center;
+  color: #555;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  padding-left: 30px;
+}
+
+/* ========== EXTERNAL CSS: <p> paragraf programmer ========== */
+/* font-family, font-size, font-weight diterapkan via External CSS */
+.paragraf-programmer {
+  font-family: sans-serif;
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ========== EXTERNAL CSS: <p> alamat ========== */
+/* background-color diterapkan via External CSS */
+.alamat {
+  background-color: yellow;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+/* ========== EXTERNAL CSS: <img> ========== */
+/* width dan height diterapkan via External CSS */
+.logo-koda {
+  width: 500px;
+  height: 500px;
+  object-fit: contain;
+  display: block;
+  margin-top: 10px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Content Box (Flexbox) */
+.content-box {
+  display: flex;
+  flex-direction: column;
+  max-width: 650px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border-left: 4px solid #3b82f6;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.content-box ol,
+.content-box ul {
+  padding-left: 20px;
+}
+
+.content-box li {
+  margin-bottom: 4px;
+}
+
+.content-box h4 {
+  margin-bottom: 12px;
+  color: #222;
+  font-size: 16px;
+}
+
+/* Link Instagram */
+a {
+  color: #e1306c;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 20px;
+  background: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: all 0.3s;
+}
+
+a:hover {
+  text-decoration: underline;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Bonus Info */
+.bonus-info {
+  text-align: center;
+  font-weight: 600;
+  color: #1e3a5f;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+  font-size: 15px;
+}
+
+/* ============================================= */
+/* MEDIA QUERIES - Responsive                    */
+/* ============================================= */
+
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  h3 {
+    font-size: 16px;
+    padding-left: 15px;
+  }
+
+  .paragraf-programmer {
+    font-size: 14px;
+  }
+
+  .foto-profil {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 10px;
+  }
+
+  .logo-koda {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+  }
+
+  .content-box {
+    padding: 12px;
+  }
+}
